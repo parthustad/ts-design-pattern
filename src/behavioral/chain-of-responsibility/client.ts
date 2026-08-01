@@ -9,7 +9,7 @@ export function runChainOfResponsibilityPatternDemo() {
 
   trainee.setNext(lead).setNext(director);
 
-  const requests = [50, 200, 10000,50000];
+  const requests = [50, 200, 10000, 50000];
 
   for (const request of requests) {
     trainee.handle(request);

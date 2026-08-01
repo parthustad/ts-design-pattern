@@ -1,4 +1,4 @@
-import {  runChainOfResponsibilityPatternDemo } from "./behavioral/chain-of-responsibility/client.js";
+import { runChainOfResponsibilityPatternDemo } from "./behavioral/chain-of-responsibility/client.js";
 import { runStrategyDemo } from "./behavioral/strategy/client.js";
 
 console.log("===== Strategy Pattern =====");

@@ -24,8 +24,7 @@
 
     "skipLibCheck": true,
 
-        "types": ["node", "jest"]
-
+    "types": ["node", "jest"]
   },
   "include": ["src"],
   "exclude": ["dist", "node_modules"]
